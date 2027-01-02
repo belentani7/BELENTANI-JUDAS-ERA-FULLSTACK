@@ -1,0 +1,10 @@
+# Internal engineering files are retained in source control, not deployed to Pages.
+exclude:
+  - "AGENTS.md"
+  - "DESIGN-REFERENCES.md"
+  - "SOURCE_PROVENANCE.md"
+  - "eslint.config.js"
+  - "playwright.config.ts"
+  - "server/*"
+  - "tests/*"
+  - "tools/*"
